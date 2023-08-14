@@ -24,9 +24,9 @@
      Site de exemplo: https://l1nq.com/qCQkI
     
     #Exemplo 1: conversão de null para não null
-    `var age: Int? = null //Criação da varivável age do tipo inteiro anulável que recebe null`
-    var myAge = age ?: 0 //Criação da variavel my age. Se a variável age estiver null, myAge recebe 0
-    println("Exemplo 1.1: " + myAge)`
+`    var age: Int? = null //Criação da varivável age do tipo inteiro anulável que recebe null`
+    `var myAge = age ?: 0 //Criação da variavel my age. Se a variável age estiver null, myAge recebe 0`
+    `println("Exemplo 1.1: " + myAge)`
 
     age = 25 //A variável age recebe o valor 25
     var newAge = age ?: 0 //A variável new age recebe o valor não nulo da variável age
